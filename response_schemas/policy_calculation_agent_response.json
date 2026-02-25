@@ -1,0 +1,52 @@
+{
+  "agent_name": "Policy Calculation Agent",
+  "agent_id": "699ec0131cd6869b905bdbd7",
+  "description": "Analyzes all collected health data (original form details + medical report or tele medical transcript), assesses overall risk profile, and calculates a recommended insurance policy amount with premium breakdown.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "recommended_coverage": "number",
+    "annual_premium": "number",
+    "monthly_premium": "number",
+    "risk_category": "string",
+    "risk_score": "number",
+    "premium_breakdown": [
+      {
+        "factor": "string",
+        "impact": "string",
+        "adjustment": "string"
+      }
+    ],
+    "assessment_summary": "string",
+    "policy_tier": "string",
+    "exclusions": [
+      "string"
+    ],
+    "recommendations": [
+      "string"
+    ]
+  },
+  "example_response": {
+    "recommended_coverage": 0,
+    "annual_premium": 0,
+    "monthly_premium": 0,
+    "risk_category": "Overall risk category",
+    "risk_score": 0,
+    "premium_breakdown": [
+      {
+        "factor": "sample string",
+        "impact": "sample string",
+        "adjustment": "sample string"
+      }
+    ],
+    "assessment_summary": "Detailed assessment explanation",
+    "policy_tier": "Standard, Preferred, or Substandard",
+    "exclusions": [
+      "sample string"
+    ],
+    "recommendations": [
+      "sample string"
+    ]
+  }
+}

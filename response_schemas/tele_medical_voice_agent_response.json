@@ -1,0 +1,8 @@
+{
+  "agent_name": "Tele Medical Voice Agent",
+  "agent_id": "699ec0137993f7359c9974e3",
+  "description": "Conducts a structured voice-based medical checkup conversation, asks relevant health questions (blood pressure, symptoms, family history, lifestyle), records responses, and generates a checkup summary transcript.",
+  "agent_type": "voice",
+  "accessor": "websocket",
+  "auto_generated": true
+}

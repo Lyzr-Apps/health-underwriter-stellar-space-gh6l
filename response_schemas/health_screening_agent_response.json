@@ -1,0 +1,30 @@
+{
+  "agent_name": "Health Screening Agent",
+  "agent_id": "699ec013346f4f61f76afe23",
+  "description": "Collects applicant health details (age, BMI, pre-existing conditions, smoking status, etc.), evaluates risk factors, and determines whether the applicant requires a physical medical checkup or a tele medical checkup based on age thresholds and risk indicators.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "routing_decision": "string",
+    "risk_level": "string",
+    "risk_score": "number",
+    "routing_reason": "string",
+    "risk_factors": [
+      "string"
+    ],
+    "health_summary": "string",
+    "applicant_name": "string"
+  },
+  "example_response": {
+    "routing_decision": "Either 'physical' or 'telemedical'",
+    "risk_level": "One of: low, moderate, high, very_high",
+    "risk_score": 0,
+    "routing_reason": "Explanation for routing decision",
+    "risk_factors": [
+      "sample string"
+    ],
+    "health_summary": "Brief summary of health profile",
+    "applicant_name": "Name of the applicant"
+  }
+}

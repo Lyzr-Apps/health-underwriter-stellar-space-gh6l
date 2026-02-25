@@ -1,0 +1,42 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Applicant Health Details",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "screening_agent",
+      "type": "Agent",
+      "label": "Health Screening Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "voice_agent",
+      "type": "Agent",
+      "label": "Tele Medical Voice Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "policy_agent",
+      "type": "Agent",
+      "label": "Policy Calculation Agent",
+      "nodeCategory": "agent"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "screening_agent"
+    },
+    {
+      "source": "screening_agent",
+      "target": "voice_agent"
+    },
+    {
+      "source": "voice_agent",
+      "target": "policy_agent"
+    }
+  ]
+}

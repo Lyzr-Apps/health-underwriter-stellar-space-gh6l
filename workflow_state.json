@@ -1,0 +1,52 @@
+{
+  "agents": [
+    {
+      "node_id": "screening_agent",
+      "agent_id": "699ec013346f4f61f76afe23",
+      "name": "Health Screening Agent",
+      "type": "text",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.2,
+      "top_p": 1,
+      "has_voice_config": false,
+      "has_image_output": false,
+      "has_file_output": false,
+      "response_schema_file": "response_schemas/health_screening_agent_response.json"
+    },
+    {
+      "node_id": "voice_agent",
+      "agent_id": "699ec0137993f7359c9974e3",
+      "name": "Tele Medical Voice Agent",
+      "type": "voice",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.4,
+      "top_p": 0.95,
+      "has_voice_config": true,
+      "has_image_output": false,
+      "has_file_output": false,
+      "voice_config": {
+        "initiator": "human",
+        "message": "",
+        "language": "English",
+        "voice": "alloy"
+      },
+      "response_schema_file": "response_schemas/tele_medical_voice_agent_response.json"
+    },
+    {
+      "node_id": "policy_agent",
+      "agent_id": "699ec0131cd6869b905bdbd7",
+      "name": "Policy Calculation Agent",
+      "type": "text",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.2,
+      "top_p": 1,
+      "has_voice_config": false,
+      "has_image_output": false,
+      "has_file_output": false,
+      "response_schema_file": "response_schemas/policy_calculation_agent_response.json"
+    }
+  ]
+}
